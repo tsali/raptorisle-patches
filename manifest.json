@@ -1,12 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "realmlist": "set realmlist 79.140.195.19",
   "patches": [
     {
-      "file": "Patch-A.MPQ",
+      "file": "patch-Z.MPQ",
       "url": "https://github.com/tsali/raptorisle-patches/releases/download/v1/Patch-A.MPQ",
       "hash": "864c5d27e11d4f366df8f9a6e42ecb42",
-      "desc": "ARAC - all races all classes"
+      "desc": "ARAC - all races all classes (loads last to win over HD patches)"
     }
   ]
 }
